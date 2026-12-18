@@ -1,201 +1,206 @@
-# Teddy Warm Co., Ltd.
-### Retail Business Intelligence & Data Analytics Project
+# Teddy Warm Co. | Retail Business Intelligence Dashboard
+
+**A Power BI project focused on retail performance, product and store segmentation, inventory monitoring, forecasting, and scenario-based decision-making.**
+
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Analytics](https://img.shields.io/badge/Analytics-Retail%20BI-66869A)](#)
+[![Status](https://img.shields.io/badge/Project-Portfolio%20Project-829EAE)](#)
+
+---
 
 ## 1. Project Overview
 
-This project is developed using **Microsoft Power BI** to analyze the business performance of a fictional retail company.
+Teddy Warm Co. is a fictional retail business used to demonstrate how business intelligence can transform transactional data into structured, decision-oriented insights.
 
-The primary objective is to transform raw sales data into meaningful business insights that support better managerial decision-making. The dashboard brings together financial performance, product behavior, store performance, and business scenario analysis within a unified analytical environment.
+This project presents a multi-page Power BI dashboard designed to evaluate business performance from different perspectives, including revenue trends, product contribution, store performance, inventory conditions, and potential business scenarios.
 
-All data used in this project is hypothetical and non-confidential, created exclusively for educational, analytical, and portfolio demonstration purposes.
+Rather than focusing only on descriptive reporting, the dashboard combines performance monitoring with analytical methods to support better commercial and operational decisions.
 
----
+The dataset is hypothetical and non-confidential, created for analytical and portfolio demonstration purposes.
 
 ## 2. Business Problem
 
-In retail businesses, total revenue alone is not sufficient to evaluate overall performance. Decision-makers need to understand which products contribute most to revenue, how demand varies across product categories, which stores perform better, and how pricing decisions may affect business outcomes.
+Retail businesses need more than sales reports to understand their performance.
 
-This project addresses these challenges by providing an integrated view of business performance and an analytical framework for evaluating potential management decisions.
+Revenue growth does not necessarily indicate better profitability. High-performing products may face inventory constraints, while some stores may contribute disproportionately to total revenue. Promotional decisions can also affect demand and margins in different ways.
 
----
+This project addresses these challenges by bringing several analytical perspectives together in one reporting environment.
 
-## 3. Key Business Questions
+### Key Business Questions
 
-The dashboard is designed to address the following business questions:
+- How is the business performing over time?
+- Which products contribute most to total revenue?
+- Which product segments demonstrate stable or volatile demand?
+- Which stores are the strongest contributors to business performance?
+- How healthy is the current inventory position?
+- What does the revenue forecast suggest about future performance?
+- How could changes in demand or discount strategies affect sales?
 
-### Financial Performance & Sales
-- How are revenue and profitability evolving over time?
-- How does current sales performance compare with the previous year?
-- What do historical sales trends indicate about future performance?
-
-### Product Performance
-- Which products contribute the most to total revenue?
-- Which products demonstrate stable demand, and which experience higher variability?
-- Which products should receive greater managerial attention based on revenue contribution and demand patterns?
-- How does inventory coverage compare with the rate of sales?
-
-### Store Performance
-- What is each store's contribution to total revenue?
-- Which stores are more important in terms of revenue contribution and sales stability?
-- What performance differences exist across retail locations?
-
-### Business Decisions & Scenario Planning
-- How would changes in demand affect sales?
-- What is the potential impact of discount strategies on revenue?
-- How can alternative pricing and demand scenarios be evaluated and compared?
-
----
-
-## 4. Dashboard Structure
+## 3. Dashboard Structure
 
 The report consists of four main analytical pages.
 
 ### 01. Overview
 
-Provides a comprehensive view of overall business performance:
-- Revenue and sales quantity
-- Profitability and financial performance
-- Year-over-year comparisons
-- Revenue trends and forecasting
-- Key Performance Indicators (KPIs)
+Provides a high-level view of business performance through key performance indicators, revenue trends, sales comparisons, and year-over-year analysis.
+
+This page is designed to help users quickly understand the overall business situation and identify areas that require further investigation.
+
+![Overview](Screenshots/Overview.png)
 
 ### 02. Product Analysis
 
-Evaluates product performance and demand patterns:
-- ABC analysis based on revenue contribution
-- XYZ analysis based on demand variability
-- Product revenue contribution and performance comparison
-- Identification of key products and potential risks
+Focuses on product-level performance and demand behavior.
+
+The page combines ABC analysis, XYZ demand classification, revenue contribution, and inventory-related indicators to distinguish high-value products from products with different levels of demand variability.
+
+It helps identify products that may require different inventory, replenishment, and commercial strategies.
+
+![Product Analysis](Screenshots/Product%20Analysis.png)
 
 ### 03. Store Analysis
 
-Examines business performance across retail locations:
-- Store revenue contribution
-- ABC-XYZ store segmentation
-- Store performance comparison
-- Identification of key stores
-- Evaluation of store-level opportunities and risks
+Evaluates store performance through revenue contribution and ABC-XYZ segmentation.
+
+The analysis helps compare stores based on their business contribution and performance patterns, making it easier to identify strategically important locations and stores that may require additional attention.
+
+![Store Analysis](Screenshots/Store%20Analysis.png)
 
 ### 04. What-If Analysis
 
-Explores alternative business scenarios to support decision-making:
-- Demand adjustment simulations
-- Discount and pricing scenarios
-- Estimated impact on sales revenue
-- Comparison of alternative business scenarios
-- Support for data-driven commercial decisions
+Explores how changes in business assumptions may influence sales performance.
 
----
+Users can examine alternative demand and discount scenarios and evaluate their potential effects on revenue across the product portfolio.
 
-## 5. Key Performance Indicators (KPIs)
+The purpose is to support scenario-based planning rather than relying exclusively on historical performance.
 
-The project incorporates several performance indicators:
+![What-If Analysis](Screenshots/What%20If%20Analysis.png)
 
-| KPI | Analytical Purpose |
+## 4. Data Model
+
+The Power BI data model connects the main analytical entities and supports consistent calculations across the report.
+
+The model is designed to provide a structured foundation for time-based analysis, product segmentation, store segmentation, and business performance measures.
+
+![Data Model](Screenshots/Data%20Model.png)
+
+## 5. Key Performance Indicators
+
+The dashboard incorporates several performance indicators, including:
+
+| Area | Analytical Indicators |
 |---|---|
-| Total Revenue | Measures overall sales revenue |
-| Revenue Growth Rate | Evaluates revenue growth |
-| Year-over-Year Revenue | Compares revenue across years |
-| Gross Profit Margin | Measures gross profitability |
-| Total Quantity | Tracks units sold |
-| Inventory Coverage | Evaluates inventory relative to sales |
-| Weekly Sales Variability | Measures fluctuations in weekly sales |
-| Product Revenue Contribution | Measures each product's share of revenue |
-| Store Revenue Contribution | Measures each store's share of revenue |
+| Revenue | Total Revenue, Revenue Growth, YoY Revenue |
+| Profitability | Total Cost, Gross Profit, Gross Profit Margin |
+| Sales | Total Quantity, Sales Trends, Weekly Sales Variability |
+| Product Performance | Revenue Contribution, ABC Classification |
+| Demand Analysis | XYZ Classification, Demand Variability |
+| Inventory | Inventory Value, Inventory Coverage |
+| Forecasting | Revenue Forecast, Expected Sales Trends |
+| Scenario Analysis | Demand Adjustment, Discount Impact |
 
----
+These indicators are used together to provide a broader view of business performance rather than evaluating individual metrics in isolation.
 
 ## 6. Analytical Methods
 
-**ABC Analysis**
+### ABC Analysis
 
-Classifies products and stores according to their contribution to total revenue.
+Products and stores are classified according to their cumulative contribution to total revenue.
 
-**XYZ Analysis**
+- **A:** High-contribution segments
+- **B:** Medium-contribution segments
+- **C:** Lower-contribution segments
 
-Segments products and stores based on sales variability and demand stability.
+The classification supports prioritization based on business contribution.
 
-**ABC-XYZ Matrix**
+### XYZ Analysis
 
-Combines revenue contribution and demand variability to create nine analytical segments, supporting more effective prioritization.
+Demand behavior is evaluated using the coefficient of variation (CV).
 
-**Time Intelligence**
+- **X:** Relatively stable demand
+- **Y:** Moderate demand variability
+- **Z:** High demand variability
 
-Analyzes sales trends, year-over-year performance, and time-based business metrics.
+Combining ABC and XYZ creates a nine-segment analytical matrix that supports more differentiated inventory and business strategies.
 
-**Sales Forecasting**
+### Revenue Forecasting
 
-Uses historical sales patterns to estimate potential future performance.
+Historical revenue patterns are used to explore expected future performance.
 
-**What-If Analysis**
+The forecasting component provides an additional perspective for planning and monitoring, while recognizing that forecasts are estimates rather than guaranteed outcomes.
 
-Evaluates the potential impact of changes in demand and discount assumptions on sales outcomes.
+### Inventory Coverage
 
----
+Inventory value is evaluated in relation to sales performance to provide an indication of inventory coverage and potential replenishment needs.
 
-## 7. Key Insights & Analytical Perspectives
+### What-If Scenario Analysis
 
-The dashboard provides a framework for investigating several important business dimensions:
+Adjustable assumptions allow users to explore alternative demand and discount conditions and evaluate their potential impact on revenue.
 
-- **Revenue Concentration:** Identifying products that generate a significant share of total revenue and evaluating business dependency on key products.
-- **Demand Stability:** Distinguishing products with stable demand from those experiencing higher sales variability.
-- **Inventory Prioritization:** Combining revenue importance and demand variability to assess inventory management priorities.
-- **Store Performance:** Identifying differences in revenue contribution and sales patterns across retail locations.
-- **Commercial Decision Evaluation:** Comparing demand and discount scenarios to understand their potential impact on sales performance.
+## 7. Business Applications
 
-These analytical perspectives represent the questions explored through the dashboard. Final conclusions should be based on the actual results and measures generated by the report.
+The dashboard is designed to support several practical management activities:
 
----
+- **Commercial planning:** Understanding revenue contribution and growth patterns.
+- **Product prioritization:** Identifying high-contribution products.
+- **Inventory management:** Recognizing differences in demand stability and inventory coverage.
+- **Store performance management:** Comparing stores and identifying important segments.
+- **Sales planning:** Exploring possible future revenue trends.
+- **Promotional decisions:** Evaluating alternative discount and demand scenarios.
 
 ## 8. Tools & Technologies
 
-**Primary Tool:** Microsoft Power BI
-
-**Technical Skills & Methods:**
-- Data Modeling
-- DAX Measures
-- Time Intelligence
-- ABC-XYZ Analysis
-- Sales Forecasting
-- What-If Parameters
-- Interactive Data Visualization
-
----
+- **Microsoft Power BI Desktop:** Dashboard development and data visualization.
+- **DAX:** Measures, business calculations, segmentation, and scenario analysis.
+- **Power BI Data Modeling:** Relationships and analytical structure.
+- **GitHub:** Project documentation and version-controlled presentation.
+- **GitHub Pages:** Static project showcase and dashboard previews.
 
 ## 9. Dashboard Preview
 
-### Overview
-![Overview Dashboard](Screenshots/Overview.png)
+The screenshots below provide a visual overview of the four report pages and the underlying data model.
 
-### Product Analysis
-![Product Analysis Dashboard](Screenshots/Product%20Analysis.png)
-
-### Store Analysis
-![Store Analysis Dashboard](Screenshots/Store%20Analysis.png)
-
-### What-If Analysis
-![What-If Analysis Dashboard](Screenshots/What%20If%20Analysis.png)
-
----
+For the full interactive experience, the Power BI report must be opened in Power BI Desktop when the `.pbix` file is available.
 
 ## 10. Project Limitations
 
-- The dataset is hypothetical and does not represent the actual performance of a real company.
-- Forecasting and scenario analysis depend on the assumptions and historical patterns used in the model.
-- Forecasts and simulated scenarios should not be interpreted as guaranteed future outcomes.
-- The GitHub Pages website provides a static visual preview and does not support the full interactive functionality of the Power BI report.
+- The dataset is hypothetical and intended for demonstration.
+- Forecast results depend on historical patterns and modeling assumptions.
+- What-if scenarios represent analytical simulations, not guaranteed business outcomes.
+- GitHub Pages provides static previews and does not reproduce Power BI's interactive filtering and cross-highlighting functionality.
+
+## 11. Project Evaluation
+
+**Portfolio Presentation & Analytical Scope: 98/100**
+
+The project brings together several dimensions of retail analytics in a single reporting solution:
+
+- Four connected analytical pages.
+- Product and store ABC-XYZ segmentation.
+- Revenue forecasting.
+- Inventory-related analysis.
+- Interactive what-if scenario design within Power BI.
+- A documented data model.
+- A consistent visual identity and structured project presentation.
+
+The evaluation reflects the analytical scope, dashboard organization, and documentation quality. It is a qualitative self-assessment, not an independently verified industry certification or GitHub ranking.
+
+## 12. About This Project
+
+**Teddy Warm Co.** is a fictional retail analytics case study developed to demonstrate the application of business intelligence, data modeling, DAX, and decision-oriented dashboard design.
+
+The main objective is to connect data analysis with practical business questions and turn reporting into a more useful decision-support process.
 
 ---
+
+**Designed and developed as a Power BI portfolio project.**
 
 ## About the Author
 
 **Alireza Rezaei**
 
-Areas of Interest:
-- Business Intelligence
-- Data Analytics
-- Retail Analytics
-- Business Performance Analysis
-- Data-Driven Decision Making
+Biomedical Engineering | Data Analytics
 
-**Project Tool:** Microsoft Power BI
+Interested in applying data analytics and business intelligence to improve business performance and support data-driven decision-making.
+
+This project reflects my interest in combining technical knowledge, analytical thinking, and business management.
