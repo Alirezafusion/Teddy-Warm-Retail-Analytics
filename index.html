@@ -1,86 +1,228 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Teddy Warm | Retail Analytics</title>
+
+<title>Teddy Warm Co. | Retail Analytics</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#F7F4ED;color:#263F55}
-header{padding:24px 8%;display:flex;justify-content:space-between;border-bottom:1px solid #D9E2E5}
-.logo{font-size:23px;font-weight:bold}
-.tag{font-size:12px;letter-spacing:2px;color:#66869A}
-.hero{text-align:center;padding:65px 20px}
-.hero h1{font-size:36px;margin-bottom:15px}
-.hero p{color:#647987;line-height:1.8;max-width:650px;margin:auto}
-.container{max-width:1150px;margin:auto;padding:0 20px 60px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.card{background:white;border-radius:16px;overflow:hidden;box-shadow:0 6px 24px rgba(38,63,85,.07)}
-.card img{width:100%;height:250px;object-fit:cover}
-.card-content{padding:24px}
-.card h2{font-size:20px;margin-bottom:10px}
-.card p{color:#647987;line-height:1.7;font-size:14px}
-.number{color:#829EAE;font-size:12px;letter-spacing:2px;margin-bottom:10px}
-footer{text-align:center;padding:25px;color:#829EAE;font-size:13px}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.hero h1{font-size:28px}}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F7F4ED;
+    color: #263F55;
+}
+
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #D9E2E5;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.tag {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #66869A;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px 65px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: auto;
+    line-height: 1.8;
+    color: #647987;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 20px 70px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(38,63,85,0.07);
+    transition: transform 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    background: #F7F4ED;
+    display: block;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.number {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #829EAE;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #647987;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 1px solid #D9E2E5;
+    color: #829EAE;
+    font-size: 13px;
+}
+
+@media(max-width:700px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">Teddy Warm Co.</div>
-<div class="tag">RETAIL ANALYTICS</div>
+    <div class="logo">Teddy Warm Co.</div>
+    <div class="tag">RETAIL ANALYTICS</div>
 </header>
 
 <section class="hero">
-<h1>Retail Business Performance</h1>
-<p>Explore retail performance, product intelligence, store analytics and business scenarios through an interactive Power BI project.</p>
+    <h1>Retail Business Performance</h1>
+
+    <p>
+        Explore retail business performance through
+        product intelligence, store analytics,
+        inventory monitoring and scenario planning.
+    </p>
 </section>
 
 <main class="container">
+
 <div class="grid">
 
-<div class="card">
-<img src="Screenshots/Overview.png" alt="Overview Dashboard">
-<div class="card-content">
-<div class="number">01 / OVERVIEW</div>
-<h2>Business Overview</h2>
-<p>Monitor overall business performance, revenue, profitability and key performance indicators.</p>
-</div>
-</div>
+    <div class="card">
+        <img src="Screenshots/Overview.png"
+             alt="Overview Dashboard">
 
-<div class="card">
-<img src="Screenshots/Product-Analysis.png" alt="Product Analysis">
-<div class="card-content">
-<div class="number">02 / PRODUCTS</div>
-<h2>Product Analysis</h2>
-<p>Explore product performance, ABC-XYZ classification and sales contribution.</p>
-</div>
-</div>
+        <div class="card-content">
+            <div class="number">01 / OVERVIEW</div>
+            <h2>Business Overview</h2>
+            <p>
+                Monitor overall business performance,
+                revenue, profitability, growth and
+                key performance indicators.
+            </p>
+        </div>
+    </div>
 
-<div class="card">
-<img src="Screenshots/Store-Analysis.png" alt="Store Analysis">
-<div class="card-content">
-<div class="number">03 / STORES</div>
-<h2>Store Analysis</h2>
-<p>Compare store performance, revenue contribution and business opportunities.</p>
-</div>
-</div>
+    <div class="card">
+        <img src="Screenshots/Product%20Analysis.png"
+             alt="Product Analysis Dashboard">
 
-<div class="card">
-<img src="Screenshots/What-If-Analysis.png" alt="What-If Analysis">
-<div class="card-content">
-<div class="number">04 / WHAT-IF</div>
-<h2>Scenario Analysis</h2>
-<p>Simulate pricing, discounts and demand changes to support business decisions.</p>
-</div>
-</div>
+        <div class="card-content">
+            <div class="number">02 / PRODUCTS</div>
+            <h2>Product Analysis</h2>
+            <p>
+                Explore product performance,
+                ABC-XYZ classification, sales
+                contribution and product opportunities.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="Screenshots/Store%20Analysis.png"
+             alt="Store Analysis Dashboard">
+
+        <div class="card-content">
+            <div class="number">03 / STORES</div>
+            <h2>Store Analysis</h2>
+            <p>
+                Compare store performance,
+                revenue contribution, store segments
+                and business opportunities.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="Screenshots/What%20If%20Analysis.png"
+             alt="What If Analysis Dashboard">
+
+        <div class="card-content">
+            <div class="number">04 / WHAT-IF</div>
+            <h2>Scenario Analysis</h2>
+            <p>
+                Simulate pricing, discount and demand
+                changes to evaluate potential business
+                outcomes and support decisions.
+            </p>
+        </div>
+    </div>
 
 </div>
 </main>
 
 <footer>
-Teddy Warm Co., Ltd. | Business Intelligence Project<br><br>
-Fictional company created for analytical purposes.
+    Teddy Warm Co., Ltd. | Business Intelligence Project
+    <br><br>
+    Fictional company created for analytical purposes.
 </footer>
+
 </body>
 </html>
