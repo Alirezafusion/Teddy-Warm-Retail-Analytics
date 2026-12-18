@@ -31,7 +31,6 @@ Evaluates product performance and demand patterns through:
 - ABC analysis based on revenue contribution
 - XYZ analysis based on demand variability
 - Product segmentation and performance comparison
-- Inventory-related analysis
 - Identification of key products and business opportunities
 
 ### 03. Store Analysis
