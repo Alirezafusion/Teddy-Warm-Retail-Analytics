@@ -65,7 +65,6 @@ Evaluates product performance and demand patterns:
 - ABC analysis based on revenue contribution
 - XYZ analysis based on demand variability
 - Product revenue contribution and performance comparison
-- Inventory coverage analysis
 - Identification of key products and potential risks
 
 ### 03. Store Analysis
